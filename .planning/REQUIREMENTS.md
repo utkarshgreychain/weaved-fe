@@ -61,8 +61,8 @@
 - [ ] **UI-02**: Home tab shows chat interface with greeting ("Hey! Utkarsh")
 - [ ] **UI-03**: Sources tab visible but placeholder ("Coming soon" or similar)
 - [ ] **UI-04**: Sidebar shows History on left (empty in v1, populated in v2 when persistence ships)
-- [ ] **UI-05**: Dark theme default with light theme toggle (theme icon top-right)
-- [ ] **UI-06**: Material Design principles: clean spacing, accessible colors, smooth interactions
+- [x] **UI-05**: Dark theme default with light theme toggle (theme icon top-right)
+- [x] **UI-06**: Material Design principles: clean spacing, accessible colors, smooth interactions
 - [ ] **UI-07**: Responsive layout -- desktop-first, mobile breakpoints (tablet, phone)
 - [ ] **UI-08**: Loading spinners, empty states, error boundaries prevent blank screens
 - [ ] **UI-09**: All interactive elements have hover states and visual feedback
@@ -178,8 +178,8 @@
 | UI-02 | Phase 4 | Pending |
 | UI-03 | Phase 1 | Pending |
 | UI-04 | Phase 1 | Pending |
-| UI-05 | Phase 1 | Pending |
-| UI-06 | Phase 1 | Pending |
+| UI-05 | Phase 1 | Complete |
+| UI-06 | Phase 1 | Complete |
 | UI-07 | Phase 1 | Pending |
 | UI-08 | Phase 1 | Pending |
 | UI-09 | Phase 1 | Pending |

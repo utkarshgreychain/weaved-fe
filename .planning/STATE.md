@@ -10,27 +10,27 @@ See: .planning/PROJECT.md (updated 2026-02-25)
 ## Current Position
 
 Phase: 1 of 6 (Foundation & App Shell)
-Plan: 1 of 3 in current phase
+Plan: 2 of 3 in current phase
 Status: Executing
-Last activity: 2026-02-24 -- Completed 01-01-PLAN.md (Backend skeleton)
+Last activity: 2026-02-25 -- Completed 01-02-PLAN.md (Frontend scaffold)
 
-Progress: [█░░░░░░░░░] 8%
+Progress: [██░░░░░░░░] 17%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 1
-- Average duration: 4min
-- Total execution time: 0.07 hours
+- Total plans completed: 2
+- Average duration: 5min
+- Total execution time: 0.17 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| 1. Foundation & App Shell | 1/3 | 4min | 4min |
+| 1. Foundation & App Shell | 2/3 | 10min | 5min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (4min)
+- Last 5 plans: 01-01 (4min), 01-02 (6min)
 - Trend: -
 
 *Updated after each plan completion*
@@ -47,6 +47,9 @@ Recent decisions affecting current work:
 - [Roadmap]: METR-02 (token cost display) deferred to Phase 6 as polish item alongside Prompt Gallery.
 - [01-01]: Used extra="ignore" in Pydantic SettingsConfigDict to coexist with existing .env vars from other services.
 - [01-01]: Added starlette.exceptions.HTTPException handler to ensure unknown routes return structured JSON instead of FastAPI's default format.
+- [01-02]: Used v16-appRouter import path for MUI material-nextjs (Next.js 16 installed as current stable).
+- [01-02]: Created ThemeRegistry client component to wrap ThemeProvider since MUI theme object has non-serializable functions.
+- [01-02]: Fixed root .gitignore lib/ pattern to /lib/ to avoid blocking weaved-fe/src/lib/.
 
 ### Pending Todos
 
@@ -56,10 +59,10 @@ None yet.
 
 - [Research]: SSE streaming on Vercel needs production-specific config validation during Phase 4 planning.
 - [Research]: LangGraph + LiteLLM integration (langchain-litellm bridge) needs validation during Phase 4 planning.
-- [Research]: MUI 7 + Tailwind v4 CSS layers integration is new -- validate during Phase 1 frontend setup.
+- [RESOLVED]: MUI 7 + Tailwind v4 CSS layers integration validated in 01-02. enableCssLayer: true + GlobalStyles layer order works correctly.
 
 ## Session Continuity
 
-Last session: 2026-02-24
-Stopped at: Completed 01-01-PLAN.md (Backend skeleton)
+Last session: 2026-02-25
+Stopped at: Completed 01-02-PLAN.md (Frontend scaffold)
 Resume file: None

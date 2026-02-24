@@ -35,7 +35,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 Plans:
 - [x] 01-01-PLAN.md — Backend skeleton: FastAPI with health check, CORS, error handling, Vercel config
-- [ ] 01-02-PLAN.md — Frontend scaffold: Next.js 15 + MUI 7 + Tailwind v4 CSS layers + dark theme system
+- [x] 01-02-PLAN.md — Frontend scaffold: Next.js 16 + MUI 7 + Tailwind v4 CSS layers + dark theme system
 - [ ] 01-03-PLAN.md — App shell UI: Header, sidebar, pages, loading/error states, keyboard shortcuts, responsive layout
 
 ### Phase 2: Authentication
@@ -122,7 +122,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & App Shell | 0/3 | Planning complete | - |
+| 1. Foundation & App Shell | 2/3 | In Progress | - |
 | 2. Authentication | 0/2 | Not started | - |
 | 3. Settings & Provider Configuration | 0/2 | Not started | - |
 | 4. Chat Core & Streaming | 0/3 | Not started | - |
