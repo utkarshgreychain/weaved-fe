@@ -5,32 +5,33 @@
 See: .planning/PROJECT.md (updated 2026-02-25)
 
 **Core value:** Users can reliably chat with their choice of LLM provider, powered by real-time streaming and flexible model configuration.
-**Current focus:** Phase 1 - Foundation & App Shell
+**Current focus:** Phase 2 - Authentication
 
 ## Current Position
 
-Phase: 1 of 6 (Foundation & App Shell) -- COMPLETE
-Plan: 3 of 3 in current phase
-Status: Phase Complete
-Last activity: 2026-02-25 -- Completed 01-03-PLAN.md (App shell UI)
+Phase: 2 of 6 (Authentication) -- IN PROGRESS
+Plan: 1 of 2 in current phase
+Status: Plan 1 Complete
+Last activity: 2026-02-25 -- Completed 02-01-PLAN.md (Backend JWT auth)
 
-Progress: [██████░░░░] 25%
+Progress: [████████░░] 33%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 3
-- Average duration: 5min
-- Total execution time: 0.25 hours
+- Total plans completed: 4
+- Average duration: 8.75min
+- Total execution time: 0.583 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 1. Foundation & App Shell | 3/3 | 15min | 5min |
+| 2. Authentication | 1/2 | 15min | 15min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (4min), 01-02 (6min), 01-03 (5min)
+- Last 5 plans: 01-01 (4min), 01-02 (6min), 01-03 (5min), 02-01 (15min)
 - Trend: stable
 
 *Updated after each plan completion*
@@ -54,6 +55,9 @@ Recent decisions affecting current work:
 - [01-03]: MUI Button href prop instead of Link component for not-found page (avoids function serialization in server components).
 - [01-03]: cmdk wrapped in MUI Dialog for consistent Material Design styling in command palette.
 - [01-03]: History chip button below header for sidebar toggle on desktop, hamburger menu on mobile.
+- [02-01]: Used HTTPBearer(auto_error=False) to control error messages for missing tokens in JWT dependency.
+- [02-01]: Direct HTTPException in auth.py (not AppException) per research patterns for security dependencies.
+- [02-01]: JWT audience set to "authenticated" per Supabase JWT structure.
 
 ### Pending Todos
 
@@ -68,5 +72,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-02-25
-Stopped at: Completed 01-03-PLAN.md (App shell UI) -- Phase 1 complete
+Stopped at: Completed 02-01-PLAN.md (Backend JWT authentication)
 Resume file: None

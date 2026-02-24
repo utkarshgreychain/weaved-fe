@@ -51,7 +51,7 @@ Plans:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 02-01-PLAN.md — Backend JWT auth: PyJWT verification dependency, AuthenticationError, /api/auth/me endpoint
+- [x] 02-01-PLAN.md — Backend JWT auth: PyJWT verification dependency, AuthenticationError, /api/auth/me endpoint
 - [ ] 02-02-PLAN.md — Frontend auth: Supabase SSR clients, middleware route protection, Google OAuth login page, logout, auth-aware UI
 
 ### Phase 3: Settings & Provider Configuration
