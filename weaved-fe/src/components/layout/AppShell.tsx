@@ -1,5 +1,6 @@
 'use client';
 
+import { usePathname } from 'next/navigation';
 import Box from '@mui/material/Box';
 import Chip from '@mui/material/Chip';
 import ViewSidebarOutlinedIcon from '@mui/icons-material/ViewSidebarOutlined';
@@ -11,10 +12,16 @@ import { CommandPalette } from '@/components/shared/CommandPalette';
 import { useUIStore } from '@/stores/uiStore';
 
 export function AppShell({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
   const theme = useTheme();
   const isDesktop = useMediaQuery(theme.breakpoints.up('md'));
   const sidebarOpen = useUIStore((s) => s.sidebarOpen);
   const toggleSidebar = useUIStore((s) => s.toggleSidebar);
+
+  // Skip shell chrome for login and auth pages
+  if (pathname === '/login' || pathname.startsWith('/auth/')) {
+    return <>{children}</>;
+  }
 
   const mainMarginLeft = isDesktop && sidebarOpen ? SIDEBAR_WIDTH : 0;
 
