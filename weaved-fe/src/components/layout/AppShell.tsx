@@ -7,6 +7,7 @@ import useMediaQuery from '@mui/material/useMediaQuery';
 import { useTheme } from '@mui/material/styles';
 import { AppHeader } from '@/components/layout/AppHeader';
 import { Sidebar, SIDEBAR_WIDTH } from '@/components/layout/Sidebar';
+import { CommandPalette } from '@/components/shared/CommandPalette';
 import { useUIStore } from '@/stores/uiStore';
 
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -21,6 +22,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     <Box className="flex min-h-screen flex-col">
       <AppHeader />
       <Sidebar />
+      <CommandPalette />
 
       {/* History toggle below header on desktop */}
       {isDesktop && (

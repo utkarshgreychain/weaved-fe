@@ -1,1 +1,19 @@
 @import "tailwindcss";
+
+/* cmdk command palette styles */
+[cmdk-group-heading] {
+  padding: 4px 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--mui-palette-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+[cmdk-item][data-selected="true"] {
+  background-color: var(--mui-palette-action-hover);
+}
+
+[cmdk-item]:hover {
+  background-color: var(--mui-palette-action-hover);
+}
