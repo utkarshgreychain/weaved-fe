@@ -12,7 +12,7 @@ Weaved ships in six phases that follow its natural dependency chain: build the a
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation & App Shell** - Backend/frontend skeletons, Material Design layout, theme system, responsive framework, deployment pipeline
+- [x] **Phase 1: Foundation & App Shell** - Backend/frontend skeletons, Material Design layout, theme system, responsive framework, deployment pipeline
 - [ ] **Phase 2: Authentication** - Google OAuth sign-up/login, JWT validation, session persistence, protected routes
 - [ ] **Phase 3: Settings & Provider Configuration** - Settings page, BYOK LLM provider setup, API key management, model selection, skill toggles
 - [ ] **Phase 4: Chat Core & Streaming** - Chat interface, SSE streaming, LLM Factory with metrics tracking, conversation management, error handling
@@ -36,7 +36,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 Plans:
 - [x] 01-01-PLAN.md — Backend skeleton: FastAPI with health check, CORS, error handling, Vercel config
 - [x] 01-02-PLAN.md — Frontend scaffold: Next.js 16 + MUI 7 + Tailwind v4 CSS layers + dark theme system
-- [ ] 01-03-PLAN.md — App shell UI: Header, sidebar, pages, loading/error states, keyboard shortcuts, responsive layout
+- [x] 01-03-PLAN.md — App shell UI: Header, sidebar, pages, loading/error states, keyboard shortcuts, responsive layout
 
 ### Phase 2: Authentication
 **Goal**: Users can securely create accounts via Google OAuth, stay logged in across refreshes, log out, and be redirected to login when unauthenticated
@@ -48,11 +48,11 @@ Plans:
   3. User can log out from Settings and is redirected to the login page
   4. Unauthenticated user attempting to access any protected page is redirected to login
   5. Backend rejects API requests that lack a valid JWT token
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 02-01: TBD
-- [ ] 02-02: TBD
+- [ ] 02-01-PLAN.md — Backend JWT auth: PyJWT verification dependency, AuthenticationError, /api/auth/me endpoint
+- [ ] 02-02-PLAN.md — Frontend auth: Supabase SSR clients, middleware route protection, Google OAuth login page, logout, auth-aware UI
 
 ### Phase 3: Settings & Provider Configuration
 **Goal**: Users can configure their preferred LLM provider, securely store API keys, select models, and toggle skills -- all persisted and applied without page reload
@@ -122,8 +122,8 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & App Shell | 2/3 | In Progress | - |
-| 2. Authentication | 0/2 | Not started | - |
+| 1. Foundation & App Shell | 3/3 | Complete | 2026-02-25 |
+| 2. Authentication | 0/2 | Planned | - |
 | 3. Settings & Provider Configuration | 0/2 | Not started | - |
 | 4. Chat Core & Streaming | 0/3 | Not started | - |
 | 5. Web Search Skill | 0/1 | Not started | - |

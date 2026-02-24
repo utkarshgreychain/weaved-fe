@@ -57,16 +57,16 @@
 
 ### UI & UX
 
-- [ ] **UI-01**: Layout matches mockups: Weaved logo top-left, Home/Sources tabs top-center, profile top-right
+- [x] **UI-01**: Layout matches mockups: Weaved logo top-left, Home/Sources tabs top-center, profile top-right
 - [ ] **UI-02**: Home tab shows chat interface with greeting ("Hey! Utkarsh")
-- [ ] **UI-03**: Sources tab visible but placeholder ("Coming soon" or similar)
-- [ ] **UI-04**: Sidebar shows History on left (empty in v1, populated in v2 when persistence ships)
+- [x] **UI-03**: Sources tab visible but placeholder ("Coming soon" or similar)
+- [x] **UI-04**: Sidebar shows History on left (empty in v1, populated in v2 when persistence ships)
 - [x] **UI-05**: Dark theme default with light theme toggle (theme icon top-right)
 - [x] **UI-06**: Material Design principles: clean spacing, accessible colors, smooth interactions
-- [ ] **UI-07**: Responsive layout -- desktop-first, mobile breakpoints (tablet, phone)
-- [ ] **UI-08**: Loading spinners, empty states, error boundaries prevent blank screens
-- [ ] **UI-09**: All interactive elements have hover states and visual feedback
-- [ ] **UI-10**: Keyboard shortcuts available (Cmd/Ctrl+K for search, etc.)
+- [x] **UI-07**: Responsive layout -- desktop-first, mobile breakpoints (tablet, phone)
+- [x] **UI-08**: Loading spinners, empty states, error boundaries prevent blank screens
+- [x] **UI-09**: All interactive elements have hover states and visual feedback
+- [x] **UI-10**: Keyboard shortcuts available (Cmd/Ctrl+K for search, etc.)
 
 ### Metrics & Observability
 
@@ -82,7 +82,7 @@
 - [ ] **PERF-03**: SSE streaming connection has heartbeat (keeps alive during slow responses)
 - [ ] **PERF-04**: SSE reconnection logic on connection drop (client-side retry)
 - [ ] **PERF-05**: Terminal "done" event marks end of response (client knows when to stop listening)
-- [ ] **PERF-06**: No blank screens -- loading states visible while data loads
+- [x] **PERF-06**: No blank screens -- loading states visible while data loads
 
 ## v2 Requirements
 
@@ -174,16 +174,16 @@
 | PROM-03 | Phase 6 | Pending |
 | PROM-04 | Phase 6 | Pending |
 | PROM-05 | Phase 6 | Pending |
-| UI-01 | Phase 1 | Pending |
+| UI-01 | Phase 1 | Complete |
 | UI-02 | Phase 4 | Pending |
-| UI-03 | Phase 1 | Pending |
-| UI-04 | Phase 1 | Pending |
+| UI-03 | Phase 1 | Complete |
+| UI-04 | Phase 1 | Complete |
 | UI-05 | Phase 1 | Complete |
 | UI-06 | Phase 1 | Complete |
-| UI-07 | Phase 1 | Pending |
-| UI-08 | Phase 1 | Pending |
-| UI-09 | Phase 1 | Pending |
-| UI-10 | Phase 1 | Pending |
+| UI-07 | Phase 1 | Complete |
+| UI-08 | Phase 1 | Complete |
+| UI-09 | Phase 1 | Complete |
+| UI-10 | Phase 1 | Complete |
 | METR-01 | Phase 4 | Pending |
 | METR-02 | Phase 6 | Pending |
 | METR-03 | Phase 4 | Pending |
@@ -193,7 +193,7 @@
 | PERF-03 | Phase 4 | Pending |
 | PERF-04 | Phase 4 | Pending |
 | PERF-05 | Phase 4 | Pending |
-| PERF-06 | Phase 1 | Pending |
+| PERF-06 | Phase 1 | Complete |
 
 **Coverage:**
 - v1 requirements: 55 total
