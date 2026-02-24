@@ -8,6 +8,9 @@ class Settings(BaseSettings):
     environment: str = "development"
     debug: bool = False
     app_version: str = "0.1.0"
+    supabase_url: str = ""
+    supabase_key: str = ""
+    supabase_jwt_secret: str = ""
 
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 

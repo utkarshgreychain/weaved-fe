@@ -39,3 +39,14 @@ class ValidationError(AppException):
             status_code=422,
             error_code="VALIDATION_ERROR",
         )
+
+
+class AuthenticationError(AppException):
+    """Authentication failed."""
+
+    def __init__(self, message: str = "Authentication required") -> None:
+        super().__init__(
+            message=message,
+            status_code=401,
+            error_code="AUTHENTICATION_ERROR",
+        )
