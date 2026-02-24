@@ -7,12 +7,12 @@
 
 ### Authentication
 
-- [ ] **AUTH-01**: User can sign up via Google OAuth
-- [ ] **AUTH-02**: User receives JWT token after successful authentication
-- [ ] **AUTH-03**: User session persists across browser refresh (token stored in secure cookie)
-- [ ] **AUTH-04**: User can log out from Settings -> clear session and redirect to login
-- [ ] **AUTH-05**: Protected routes redirect unauthenticated users to login
-- [ ] **AUTH-06**: JWT validation on all backend API endpoints
+- [x] **AUTH-01**: User can sign up via Google OAuth
+- [x] **AUTH-02**: User receives JWT token after successful authentication
+- [x] **AUTH-03**: User session persists across browser refresh (token stored in secure cookie)
+- [x] **AUTH-04**: User can log out from Settings -> clear session and redirect to login
+- [x] **AUTH-05**: Protected routes redirect unauthenticated users to login
+- [x] **AUTH-06**: JWT validation on all backend API endpoints
 
 ### Settings & Configuration
 
@@ -139,12 +139,12 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| AUTH-01 | Phase 2 | Pending |
-| AUTH-02 | Phase 2 | Pending |
-| AUTH-03 | Phase 2 | Pending |
-| AUTH-04 | Phase 2 | Pending |
-| AUTH-05 | Phase 2 | Pending |
-| AUTH-06 | Phase 2 | Pending |
+| AUTH-01 | Phase 2 | Complete |
+| AUTH-02 | Phase 2 | Complete |
+| AUTH-03 | Phase 2 | Complete |
+| AUTH-04 | Phase 2 | Complete |
+| AUTH-05 | Phase 2 | Complete |
+| AUTH-06 | Phase 2 | Complete |
 | SETT-01 | Phase 3 | Pending |
 | SETT-02 | Phase 3 | Pending |
 | SETT-03 | Phase 3 | Pending |

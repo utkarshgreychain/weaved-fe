@@ -9,30 +9,30 @@ See: .planning/PROJECT.md (updated 2026-02-25)
 
 ## Current Position
 
-Phase: 2 of 6 (Authentication) -- IN PROGRESS
-Plan: 1 of 2 in current phase
-Status: Plan 1 Complete
-Last activity: 2026-02-25 -- Completed 02-01-PLAN.md (Backend JWT auth)
+Phase: 2 of 6 (Authentication) -- COMPLETE
+Plan: 2 of 2 in current phase
+Status: Phase Complete
+Last activity: 2026-02-25 -- Completed 02-02-PLAN.md (Frontend Supabase auth)
 
-Progress: [████████░░] 33%
+Progress: [██████████] 50%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 4
-- Average duration: 8.75min
-- Total execution time: 0.583 hours
+- Total plans completed: 5
+- Average duration: 7.8min
+- Total execution time: 0.65 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 1. Foundation & App Shell | 3/3 | 15min | 5min |
-| 2. Authentication | 1/2 | 15min | 15min |
+| 2. Authentication | 2/2 | 33min | 16.5min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (4min), 01-02 (6min), 01-03 (5min), 02-01 (15min)
-- Trend: stable
+- Last 5 plans: 01-01 (4min), 01-02 (6min), 01-03 (5min), 02-01 (15min), 02-02 (3min)
+- Trend: stable, frontend plan faster than backend
 
 *Updated after each plan completion*
 
@@ -58,6 +58,11 @@ Recent decisions affecting current work:
 - [02-01]: Used HTTPBearer(auto_error=False) to control error messages for missing tokens in JWT dependency.
 - [02-01]: Direct HTTPException in auth.py (not AppException) per research patterns for security dependencies.
 - [02-01]: JWT audience set to "authenticated" per Supabase JWT structure.
+- [02-02]: Used @supabase/ssr (not deprecated auth-helpers) for secure SSR patterns with getAll/setAll cookie API.
+- [02-02]: Next.js middleware for centralized token refresh + route protection (single auth source of truth).
+- [02-02]: Zustand store mirrors server auth state for UI display, not as source of truth.
+- [02-02]: Login/layout.tsx bypasses AppShell chrome (no header/sidebar on login route).
+- [02-02]: PKCE code exchange via /auth/callback route handler with redirect to home on success.
 
 ### Pending Todos
 
@@ -72,5 +77,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-02-25
-Stopped at: Completed 02-01-PLAN.md (Backend JWT authentication)
+Stopped at: Completed 02-02-PLAN.md (Frontend Supabase authentication)
 Resume file: None

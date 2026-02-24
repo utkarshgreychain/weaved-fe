@@ -13,7 +13,7 @@ Weaved ships in six phases that follow its natural dependency chain: build the a
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Foundation & App Shell** - Backend/frontend skeletons, Material Design layout, theme system, responsive framework, deployment pipeline
-- [ ] **Phase 2: Authentication** - Google OAuth sign-up/login, JWT validation, session persistence, protected routes
+- [x] **Phase 2: Authentication** - Google OAuth sign-up/login, JWT validation, session persistence, protected routes
 - [ ] **Phase 3: Settings & Provider Configuration** - Settings page, BYOK LLM provider setup, API key management, model selection, skill toggles
 - [ ] **Phase 4: Chat Core & Streaming** - Chat interface, SSE streaming, LLM Factory with metrics tracking, conversation management, error handling
 - [ ] **Phase 5: Web Search Skill** - Skills UI, Web Search toggle, Tavily-powered search in chat, source citations
@@ -52,7 +52,7 @@ Plans:
 
 Plans:
 - [x] 02-01-PLAN.md — Backend JWT auth: PyJWT verification dependency, AuthenticationError, /api/auth/me endpoint
-- [ ] 02-02-PLAN.md — Frontend auth: Supabase SSR clients, middleware route protection, Google OAuth login page, logout, auth-aware UI
+- [x] 02-02-PLAN.md — Frontend auth: Supabase SSR clients, middleware route protection, Google OAuth login page, logout, auth-aware UI
 
 ### Phase 3: Settings & Provider Configuration
 **Goal**: Users can configure their preferred LLM provider, securely store API keys, select models, and toggle skills -- all persisted and applied without page reload
