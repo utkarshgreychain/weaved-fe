@@ -34,7 +34,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans**: 3 plans
 
 Plans:
-- [ ] 01-01-PLAN.md — Backend skeleton: FastAPI with health check, CORS, error handling, Vercel config
+- [x] 01-01-PLAN.md — Backend skeleton: FastAPI with health check, CORS, error handling, Vercel config
 - [ ] 01-02-PLAN.md — Frontend scaffold: Next.js 15 + MUI 7 + Tailwind v4 CSS layers + dark theme system
 - [ ] 01-03-PLAN.md — App shell UI: Header, sidebar, pages, loading/error states, keyboard shortcuts, responsive layout
 
